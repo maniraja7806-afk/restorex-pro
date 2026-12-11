@@ -1,0 +1,16 @@
+# Maven build output, installers & transient caches
+target/
+dist/
+*.class
+*.log
+
+# SQLite transient WAL/SHM files
+*.db-wal
+*.db-shm
+
+# IDE & OS files
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db

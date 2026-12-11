@@ -1,0 +1,4 @@
+AssetID,Department,Hostname,Criticality
+WIN-001,Engineering,WS-ENG-01,High
+WIN-002,Finance,WS-FIN-04,Critical
+WIN-003,Design,WS-DES-02,Medium

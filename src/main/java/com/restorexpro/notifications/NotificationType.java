@@ -1,0 +1,13 @@
+package com.restorexpro.notifications;
+
+public enum NotificationType {
+    BACKUP_COMPLETED,
+    BACKUP_FAILED,
+    DESTINATION_UNAVAILABLE,
+    INSUFFICIENT_STORAGE,
+    INTEGRITY_FAILED,
+    SCHEDULED_MISSED,
+    RESTORE_COMPLETED,
+    SYNC_CONFLICT,
+    SYSTEM_INFO
+}
